@@ -1,3 +1,9 @@
+
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Flask](https://img.shields.io/badge/Flask-Backend-black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue)
+![Groq](https://img.shields.io/badge/AI-Groq-green)
+
 # 🚀 DIU SWE Career Hub  
 
 ### AI-Assisted Recruitment System for DIU Software Engineering Department  
@@ -22,6 +28,20 @@ It provides a **centralized job portal** enhanced with an **AI-powered chatbot**
 
 ---
 
+## 📸 Screenshots
+
+### 🏠 Homepage
+![Homepage](assets/home.png)
+
+### 🤖 Chatbot Interface
+![Chatbot](assets/chatbot.png)
+
+### 📋 Job Listings
+![Job Listings](assets/vacancy.png)
+
+### 🛠 Admin Panel
+![Admin Panel](assets/admin.png)
+---
 ## 🤖 AI Chatbot  
 
 - 💬 Integrated **AI chatbot using Groq API (LLaMA 3.1)**  
@@ -64,8 +84,9 @@ This project was originally developed as a **3rd year academic project** in coll
 - Implemented **secure environment variable handling**  
 - Improved chatbot logic to use **real database context**  
 
-🔗 **Pull Request:**  
-👉 https://github.com/RoushanKhalid/DIU_SWE_Career_Hub/pull/1  
+🔗 **Pull Requests:**  
+- Chatbot + PostgreSQL Migration: https://github.com/RoushanKhalid/DIU_SWE_Career_Hub/pull/2  
+- README Enhancement: https://github.com/RoushanKhalid/DIU_SWE_Career_Hub/pull/3   
 
 ---
 
@@ -93,3 +114,4 @@ DB_PASSWORD=your_password
 
 # Run application
 python app.py
+```
