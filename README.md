@@ -1,68 +1,95 @@
-# DIU SWE Career Hub 🚀  
+# 🚀 DIU SWE Career Hub  
 
-**AI-Assisted Recruitment System for DIU SWE**  
+### AI-Assisted Recruitment System for DIU Software Engineering Department  
 
-The **DIU SWE Career Hub** is a web-based recruitment platform designed to streamline faculty, lab support, and administrative hiring for the **Software Engineering Department of Daffodil International University (DIU SWE)**.  
+The **DIU SWE Career Hub** is a web-based recruitment platform designed to streamline hiring processes for faculty, lab support, and administrative roles within the **Software Engineering Department of Daffodil International University (DIU)**.  
 
-It provides a **centralized job listing system** with an **AI-powered chatbot** to assist applicants with job-related queries. A **secure admin panel** enables authorized administrators to manage job postings and applications efficiently.  
+It provides a **centralized job portal** enhanced with an **AI-powered chatbot**, enabling applicants to easily explore opportunities, understand requirements, and navigate the application process.  
 
 ---
 
-## 🔹 Key Features  
+## 🌟 Key Features  
 
-### **For Applicants**  
+### 👨‍🎓 For Applicants  
+- ✅ **Job Listings Dashboard** – View available job openings with descriptions, requirements, and salary details  
+- ✅ **Easy Application System** – Submit applications through a structured form  
+- ✅ **AI Chatbot Assistance** – Get instant answers to job-related queries  
 
-✅ **Vacancy Table** – Displays job openings with course requirements, salaries, and descriptions.  
-✅ **Apply Button** – Clicking "Apply" opens a structured form for application submission.  
-✅ **AI Chatbot Assistance** – Provides instant responses about job openings, eligibility, and deadlines.  
+### 🛠 For Administrators  
+- 🔐 **Secure Admin Panel** – Authentication-based access  
+- 📊 **Job Management** – Create, update, and delete job postings  
+- 📁 **Application Management** – Review and manage submitted applications  
 
-### **For Administrators (Secure Access)**  
+---
 
-✅ **Admin Panel (Authentication Required)** – Accessible via a dedicated "Admin Panel" at the top corner of the webpage.  
-✅ **Job & Application Management** – Administrators can create, update, delete, and review job postings and applications.  
+## 🤖 AI Chatbot  
+
+- 💬 Integrated **AI chatbot using Groq API (LLaMA 3.1)**  
+- 📌 Provides responses based on **real-time job data from the database**  
+- 🚫 Prevents hallucination when no jobs are available  
+- ⚡ Fast and lightweight inference using Groq  
 
 ---
 
 ## 🛠 Tech Stack  
 
-- **Backend:** Python (Flask)  
-- **Database:** MySQL  
-- **Frontend:** HTML/CSS  
-- **AI Chatbot:** OpenAI GPT-3.5 Turbo
-- **Deployment:** Streamlit  
+| Layer       | Technology |
+|------------|-----------|
+| **Backend** | Flask (Python) |
+| **Database** | PostgreSQL |
+| **Frontend** | HTML, CSS |
+| **AI Model** | Groq (LLaMA 3.1) |
+| **Environment** | Python Virtual Environment |
 
 ---
 
-## 🤖 AI Chatbot Functionality  
+## 🧩 System Improvements  
 
-🔹 Provides **real-time answers** regarding job details, qualifications, and application procedures.  
-🔹 Integrated with **OpenAI GPT-3.5 Turbo** for automated responses.  
-
----
-
-## 📌 Implementation Roadmap  
-
-📍 **Phase 1: Design & Planning** – Define chatbot logic, admin authentication, and database structure.  
-📍 **Phase 2: Development** – Implement vacancy table, admin panel, and chatbot integration.  
-📍 **Phase 3: Testing & Optimization** – Validate chatbot responses, application workflow, and admin functionalities.  
-📍 **Phase 4: Deployment & Maintenance** – Launch the platform using **Streamlit** and optimize based on feedback.  
+- 🔄 Migrated database from **MySQL → PostgreSQL**  
+- 🤖 Replaced deprecated OpenAI integration with **Groq API**  
+- ⚙️ Improved backend stability and error handling  
+- 🔐 Secured sensitive data using `.env` and `.gitignore`  
+- 🐛 Fixed schema mismatch issues (e.g., invalid columns)  
 
 ---
 
-## ✅ Expected Outcomes  
+## 👨‍💻 My Contribution  
 
-✔️ **For Applicants:** A seamless, AI-assisted job application experience.  
-✔️ **For Administrators:** A structured, secure, and efficient recruitment management system.  
-✔️ **For DIU SWE:** A transparent, AI-powered recruitment platform ensuring fair hiring practices.  
+This project was originally developed as a **3rd year academic project** in collaboration with **SK Roushan Khalid**.  
+
+### ✨ My Enhancements:  
+- Integrated **AI chatbot using Groq API**  
+- Migrated database from **MySQL to PostgreSQL**  
+- Fixed backend issues and improved system reliability  
+- Implemented **secure environment variable handling**  
+- Improved chatbot logic to use **real database context**  
+
+🔗 **Pull Request:**  
+👉 https://github.com/RoushanKhalid/DIU_SWE_Career_Hub/pull/1  
 
 ---
 
-## 🎯 Conclusion  
+## 📌 How to Run Locally  
 
-The **DIU SWE Career Hub** will enhance recruitment efficiency by combining **AI-powered assistance** with **human-driven decision-making**. It ensures a **structured, accessible, and transparent hiring process**, benefiting both applicants and administrators.  
+```bash
+# Clone repository
+git clone https://github.com/bringerofdarkness/DIU_SWE_Career_Hub.git
 
-This AI-assisted platform will make hiring **faster, smarter, and more efficient** while preserving **fairness and human oversight**.  
+cd DIU_SWE_Career_Hub
 
----
+# Create virtual environment
+python -m venv venv
+venv\Scripts\activate   # Windows
 
-🚀 **Contributions & Feedback are welcome!**
+# Install dependencies
+pip install -r requirements.txt
+
+# Setup environment variables (.env)
+GROQ_API_KEY=your_api_key
+DB_HOST=localhost
+DB_NAME=diu_swe_career_hub
+DB_USER=postgres
+DB_PASSWORD=your_password
+
+# Run application
+python app.py
